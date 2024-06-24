@@ -82,3 +82,16 @@ This week, I developed a comprehensive strategy for our RDF-to-text generation p
 ### Conclusion
 
 This week, I have developed a detailed strategy to enhance our RDF-to-text generation pipeline by sequentially fine-tuning NABU and LLMs. The approach focuses on improving the quality, coherence, and naturalness of the generated text while addressing multilingual and language-specific challenges. I look forward to implementing and refining this strategy in the coming weeks.
+
+### Workflow Diagram
+
+```mermaid
+graph TD;
+    A[RDF Triples] -->|Step 1| B[NABU]
+    B -->|Initial Text| C[LLM]
+    C -->|Refined Text| D[Evaluation]
+    D --> E[Error Analysis & Refinement]
+    E -->|Feedback Loop| B
+    E -->|Feedback Loop| C
+```
+
