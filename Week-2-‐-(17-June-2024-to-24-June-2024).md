@@ -77,7 +77,7 @@ This week, I developed a comprehensive strategy for our RDF-to-text generation p
 - Explore graph-based neural architectures and alternative reification approaches.
 
 ### Language Focus
-- We will be focusing on generating and refining text in **English**, **German**, **Portuguese** and **Hindi** if possible.
+- The main focus is on generating and refining text in **English**, **German**, **Portuguese** and **Hindi** if possible.
 
 ### Conclusion
 
