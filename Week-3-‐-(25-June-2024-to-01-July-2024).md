@@ -4,6 +4,23 @@
 
 This week, I've made significant progress in implementing a Graph Isomorphism Network (GIN) with transformers for the DBPedia NABU system. The goal is to replace the current GAT (Graph Attention Network) encoder with a GIN, while maintaining the transformer decoder. Here's a detailed breakdown of the work done so far.
 
+Certainly! Here's a concise markdown section for code access:
+
+## Code Access
+
+The complete implementation of the Graph Isomorphism Network (GIN) with Transformers for the DBpedia NABU system can be found in the following Colab notebook:
+
+[GIN Implementation Notebook](https://github.com/kavyagl2/Google-Summer-of-Code-24/blob/5cd61db3a480979bb63e2d1a6e9fa8bbac36b8d7/GIN.ipynb)
+
+This notebook contains all the code snippets discussed in this update, including:
+- Environment setup and library imports
+- Dataset loading and preprocessing
+- T5 model initialization
+- GIN model implementation
+- Data pipeline setup
+
+Feel free to review the code, run it, or suggest improvements directly on GitHub. Your feedback and contributions are welcome!
+
 ## Code Implementation
 
 ### 1. Environment Setup
